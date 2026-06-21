@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>E-Commerce Cart</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="./mobile.jpg" alt="Mobile">
+            <h2>Mobile</h2>
+            <p>Price: $200</p>
+            <button onclick="addToCart(products[0])">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="./16d0eb959880e77107fbd8f7205e2659.jpg" alt="Laptop">
+            <h2>Laptop</h2>
+            <p>Price: $500</p>
+            <button onclick="addToCart(products[1])">
+                Add To Cart
+            </button>
+        </div>
+
+    </div>
+
+    <div class="cart-box">
+        <h2>Cart Items</h2>
+        <ul id="cartList"></ul>
+        <h3 id="total">Total: $0</h3>
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
